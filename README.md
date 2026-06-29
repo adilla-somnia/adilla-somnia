@@ -1,16 +1,21 @@
-## Hi there 👋
+# hey, it's adilla
+*a data analyst in the making*
 
-<!--
-**adilla-somnia/adilla-somnia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+i work with data, train AI models, build web apps and i'm constantly learning something new.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### what you'll see around here
+* Python for AI training
+* Data analysis with SQL and Power BI
+* Full stack apps with JS/TS
+* CI pipelines
+* *and more...*
+
+---
+
+### me on other places
+* [linkedin/maria-adilla-lopes-da-silva](https://www.linkedin.com/in/maria-adilla-lopes-da-silva-1900b1210/)
+* [kaggle/adillalopes](https://www.kaggle.com/adillalopes)
+
+🌈 *enjoy* 🌈
